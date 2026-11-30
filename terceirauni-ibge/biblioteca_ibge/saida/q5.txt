@@ -1,0 +1,8 @@
+=== Questão 5: existe rota entre Pau dos Ferros e Natal? ===
+Grafo do RN: 167 vértices e 318 arestas (ligações de até 20 km)
+
+NÃO existe rota: as conexões de até 20 km não são suficientes para ligar
+Pau dos Ferros a Natal.
+
+A partir de Pau dos Ferros só se alcançam 40 município(s) (contando ele mesmo);
+a partir de Natal, 69 município(s).

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="sans-serif">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="50" y="34" font-size="22" font-weight="bold" fill="#222">Caixeiro viajante: 19 municípios do RN (A e B), saindo de Acari</text>
+<text x="50" y="58" font-size="15" fill="#444">Rota ótima (Held-Karp): 993.81 km em linha reta (Haversine), sem mapa de fundo</text>
+<line x1="561.3" y1="489.6" x2="614.8" y2="362.4" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="614.8" y1="362.4" x2="751.5" y2="370.9" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="751.5" y1="370.9" x2="898.4" y2="433.3" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="898.4" y1="433.3" x2="990.0" y2="488.4" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="990.0" y1="488.4" x2="947.8" y2="427.7" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="947.8" y1="427.7" x2="843.0" y2="376.4" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="843.0" y1="376.4" x2="790.9" y2="285.8" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="790.9" y1="285.8" x2="594.4" y2="278.0" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="594.4" y1="278.0" x2="558.4" y2="235.2" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="558.4" y1="235.2" x2="548.3" y2="196.9" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="548.3" y1="196.9" x2="462.7" y2="264.5" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="462.7" y1="264.5" x2="463.0" y2="110.0" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="463.0" y1="110.0" x2="295.1" y2="126.3" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="295.1" y1="126.3" x2="230.9" y2="274.4" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="230.9" y1="274.4" x2="110.0" y2="431.4" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="110.0" y1="431.4" x2="199.0" y2="473.8" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="199.0" y1="473.8" x2="216.4" y2="432.6" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="216.4" y1="432.6" x2="262.5" y2="417.3" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<line x1="262.5" y1="417.3" x2="561.3" y2="489.6" stroke="#c0392b" stroke-width="2" marker-end="url(#seta)"/>
+<circle cx="561.3" cy="489.6" r="6" fill="#1e8449" stroke="white" stroke-width="1.5"/>
+<text x="561.3" y="478.6" font-size="13" fill="#111" text-anchor="middle">1. Acari</text>
+<circle cx="614.8" cy="362.4" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="614.8" y="382.4" font-size="13" fill="#111" text-anchor="middle">2. Bodó</text>
+<circle cx="751.5" cy="370.9" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="751.5" y="359.9" font-size="13" fill="#111" text-anchor="middle">3. Barcelona</text>
+<circle cx="898.4" cy="433.3" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="898.4" y="453.3" font-size="13" fill="#111" text-anchor="middle">4. Brejinho</text>
+<circle cx="990.0" cy="488.4" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="990.0" y="477.4" font-size="13" fill="#111" text-anchor="middle">5. Baía Formosa</text>
+<circle cx="947.8" cy="427.7" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="947.8" y="447.7" font-size="13" fill="#111" text-anchor="middle">6. Arez</text>
+<circle cx="843.0" cy="376.4" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="843.0" y="365.4" font-size="13" fill="#111" text-anchor="middle">7. Bom Jesus</text>
+<circle cx="790.9" cy="285.8" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="790.9" y="305.8" font-size="13" fill="#111" text-anchor="middle">8. Bento Fernandes</text>
+<circle cx="594.4" cy="278.0" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="594.4" y="267.0" font-size="13" fill="#111" text-anchor="middle">9. Angicos</text>
+<circle cx="558.4" cy="235.2" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="558.4" y="255.2" font-size="13" fill="#111" text-anchor="middle">10. Afonso Bezerra</text>
+<circle cx="548.3" cy="196.9" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="548.3" y="185.9" font-size="13" fill="#111" text-anchor="middle">11. Alto do Rodrigues</text>
+<circle cx="462.7" cy="264.5" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="462.7" y="284.5" font-size="13" fill="#111" text-anchor="middle">12. Assú</text>
+<circle cx="463.0" cy="110.0" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="463.0" y="99.0" font-size="13" fill="#111" text-anchor="middle">13. Areia Branca</text>
+<circle cx="295.1" cy="126.3" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="295.1" y="146.3" font-size="13" fill="#111" text-anchor="middle">14. Baraúna</text>
+<circle cx="230.9" cy="274.4" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="230.9" y="263.4" font-size="13" fill="#111" text-anchor="middle">15. Apodi</text>
+<circle cx="110.0" cy="431.4" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="110.0" y="451.4" font-size="13" fill="#111" text-anchor="middle">16. Água Nova</text>
+<circle cx="199.0" cy="473.8" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="199.0" y="462.8" font-size="13" fill="#111" text-anchor="middle">17. Alexandria</text>
+<circle cx="216.4" cy="432.6" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="216.4" y="452.6" font-size="13" fill="#111" text-anchor="middle">18. Antônio Martins</text>
+<circle cx="262.5" cy="417.3" r="6" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+<text x="262.5" y="406.3" font-size="13" fill="#111" text-anchor="middle">19. Almino Afonso</text>
+<line x1="50.0" y1="609.6" x2="98.7" y2="609.6" stroke="#222" stroke-width="3"/>
+<text x="106.7" y="614.6" font-size="13" fill="#222">20 km</text>
+<text x="680" y="614.6" font-size="12" fill="#555">Verde = origem (Acari). Números = ordem de visitação.</text>
+</svg>

@@ -1,0 +1,25 @@
+=== Questão 6: menor rota entre Pau dos Ferros e João Pessoa ===
+Municípios considerados (RN, CE e PB): 574
+
+Grafo: 574 vértices e 2368 arestas (ligações de até 30.00 km)
+Menor rota (19 cidades, 18 trechos):
+  Pau dos Ferros                 (RN)
+  -> Antônio Martins             (RN)  trecho:   29.05 km
+  -> Catolé do Rocha             (PB)  trecho:   26.66 km
+  -> São Bento                   (PB)  trecho:   28.82 km
+  -> Serra Negra do Norte        (RN)  trecho:   19.25 km
+  -> São João do Sabugi          (RN)  trecho:   23.29 km
+  -> Várzea                      (PB)  trecho:   17.51 km
+  -> São José do Sabugi          (PB)  trecho:   26.13 km
+  -> Equador                     (RN)  trecho:   18.73 km
+  -> São Vicente do Seridó       (PB)  trecho:   23.95 km
+  -> Olivedos                    (PB)  trecho:   22.60 km
+  -> Pocinhos                    (PB)  trecho:   19.96 km
+  -> Montadas                    (PB)  trecho:   17.46 km
+  -> Matinhas                    (PB)  trecho:   19.11 km
+  -> Juarez Távora               (PB)  trecho:   22.08 km
+  -> Gurinhém                    (PB)  trecho:   14.16 km
+  -> Riachão do Poço             (PB)  trecho:   16.47 km
+  -> Cruz do Espírito Santo      (PB)  trecho:   20.12 km
+  -> João Pessoa                 (PB)  trecho:   25.69 km
+Distância total: 391.06 km

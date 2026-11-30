@@ -1,0 +1,19 @@
+=== Questão 1: distância entre duas cidades ===
+(dados: dados/municipios.csv)
+
+Município: Pau dos Ferros (RN)
+  Código IBGE: 2409407
+  Latitude:    -6.102950
+  Longitude:   -38.158300
+Município: Mossoró (RN)
+  Código IBGE: 2408003
+  Latitude:    -5.185750
+  Longitude:   -37.347100
+
+Distância (Haversine) entre Pau dos Ferros e Mossoró: 135.86 km
+
+Observação: este valor é a distância de grande círculo, isto é, o menor caminho
+sobre a superfície da Terra entre os dois pontos ("em linha reta"). Ele NÃO é a
+distância por rodovias, que é maior porque as estradas não seguem a linha reta.
+Além disso, as coordenadas são o centro da caixa envolvente do município, e não
+a sede da cidade.

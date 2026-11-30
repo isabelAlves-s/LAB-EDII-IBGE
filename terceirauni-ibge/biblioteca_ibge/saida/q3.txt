@@ -1,0 +1,14 @@
+=== Questão 3: municípios do RN a <= 100 km de Mossoró e de Pau dos Ferros ===
+Municípios do RN considerados: 167
+
+Município                      Até Mossoró (km)   Até Pau dos Ferros (km)
+Apodi                          75.67              61.85
+Campo Grande                   79.22              96.03
+Caraúbas                       70.67              72.90
+Felipe Guerra                  52.18              83.70
+Itaú                           94.38              41.73
+Janduís                        91.14              76.38
+Olho d'Água do Borges          97.06              51.31
+Severiano Melo                 95.15              41.94
+
+Quantidade de municípios encontrados: 8
